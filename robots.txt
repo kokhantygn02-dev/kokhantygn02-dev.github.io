@@ -1,2 +1,4 @@
 User-agent: *
 Allow: /
+
+Sitemap: https://kokhantygn02-dev.github.io/sitemap.xml
